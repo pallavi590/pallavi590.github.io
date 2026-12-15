@@ -37,7 +37,7 @@ h1 { font-size: clamp(40px, 6.6vw, 88px); font-weight: 700; letter-spacing: -.04
 .hl { background: var(--hl); padding: 0 .14em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .hero-sub { font-size: clamp(19px, 2vw, 26px); font-weight: 600; letter-spacing: -.02em; line-height: 1.42; margin: 28px 0 0; max-width: 640px; }
 .portrait {
-  position: absolute; right: 9%; top: 13%; width: clamp(150px, 17vw, 230px); aspect-ratio: 1; object-fit: cover; object-position: 50% 80%;
+  position: absolute; right: 9%; top: 13%; width: clamp(150px, 17vw, 230px); aspect-ratio: 1; object-fit: cover; object-position: 50% 50%;
   border: 8px solid #f1f5f6;
 }
 
