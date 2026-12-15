@@ -51,9 +51,8 @@ h2 { font-size: clamp(30px, 4.6vw, 58px); max-width: 960px; margin-bottom: 44px;
 .intro { margin: -24px 0 28px; font-weight: 500; }
 
 .beliefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-.beliefs { gap: 48px 64px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); max-width: 1180px; }
-.belief h3 { font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; text-transform: none; letter-spacing: -.035em; line-height: 1.12; margin: 18px 0 14px; }
-.belief p { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -.015em; line-height: 1.5; }
+.belief h3 { font-size: 22px; margin: 22px 0 12px; line-height: 1.1; }
+.belief p { margin: 0; font-size: 16px; }
 h2.hero-style { font-size: clamp(34px, 5vw, 64px); font-weight: 700; text-transform: none; letter-spacing: -.045em; line-height: 1.1; }
 
 /* by the numbers marquee */
