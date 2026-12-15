@@ -1,0 +1,122 @@
+:root {
+  --bg: #faf6f0;
+  --surface: #ffffff;
+  --ink: #1f1a17;
+  --muted: #6b625b;
+  --line: #e6ddd2;
+  --accent: #c2410c;
+  --accent-soft: #fdeee4;
+  --serif: "Fraunces", Georgia, serif;
+  --sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17130f;
+    --surface: #211b16;
+    --ink: #f3ece4;
+    --muted: #b3a89c;
+    --line: #3a312a;
+    --accent: #fb923c;
+    --accent-soft: #2e2017;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.65 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 700px; }
+
+/* nav */
+nav { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+nav .name { font-family: var(--serif); font-weight: 600; font-size: 20px; color: var(--ink); text-decoration: none; }
+nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; font-size: 15px; }
+nav ul a { color: var(--muted); text-decoration: none; }
+nav ul a:hover { color: var(--ink); }
+@media (max-width: 640px) { nav ul li.hide-sm { display: none; } nav ul { gap: 14px; } }
+
+/* hero */
+.hero { padding: 88px 0 72px; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 260px; gap: 56px; align-items: center; }
+.eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin: 0 0 18px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; }
+h1 { font-size: clamp(38px, 6vw, 60px); margin: 0 0 22px; }
+h1 em { font-style: italic; color: var(--accent); font-weight: 500; }
+.lede { font-size: 20px; color: var(--muted); max-width: 580px; margin: 0 0 30px; }
+.portrait { width: 260px; height: 260px; border-radius: 50%; object-fit: cover; object-position: 50% 75%; border: 6px solid var(--surface); box-shadow: 0 10px 40px rgba(0,0,0,.12); }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1.5px solid var(--ink); color: var(--ink); }
+.btn.primary { background: var(--ink); color: var(--bg); }
+.btn:hover { opacity: .85; }
+@media (max-width: 760px) {
+  .hero { padding: 48px 0; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 32px; }
+  .portrait { width: 180px; height: 180px; order: -1; }
+}
+
+/* sections */
+section { padding: 80px 0; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(30px, 4vw, 40px); margin: 0 0 16px; }
+.section-intro { color: var(--muted); font-size: 19px; max-width: 640px; margin: 0 0 44px; }
+
+/* beliefs */
+.beliefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.belief { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 28px; }
+.belief .num { font-family: var(--serif); font-size: 15px; color: var(--accent); font-weight: 600; }
+.belief h3 { font-size: 22px; margin: 8px 0 10px; }
+.belief p { margin: 0; color: var(--muted); font-size: 16px; }
+.read-more { margin-top: 36px; font-weight: 600; }
+
+/* highlights */
+.highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.highlights ul { list-style: none; margin: 0; padding: 0; }
+.highlights li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.highlights li:first-child { padding-top: 0; }
+.highlights li strong { display: block; font-family: var(--serif); font-size: 19px; font-weight: 600; margin-bottom: 4px; }
+.highlights li span { color: var(--muted); font-size: 16px; }
+.photo-stack { display: grid; gap: 16px; }
+.photo-stack figure { margin: 0; }
+.photo-stack img { border-radius: 14px; width: 100%; aspect-ratio: 16/10; object-fit: cover; }
+.photo-stack figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+@media (max-width: 760px) { .highlights { grid-template-columns: 1fr; } }
+
+/* brands */
+.brands { display: flex; flex-wrap: wrap; gap: 10px 12px; margin-top: 8px; }
+.brands span { padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; font-size: 15px; background: var(--surface); }
+
+/* work */
+.work { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+.card { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 26px; text-decoration: none; color: var(--ink); transition: transform .15s, border-color .15s; }
+.card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.card .tag { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+.card h3 { font-size: 20px; margin: 10px 0 8px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+
+/* skills */
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 32px; }
+.skills h3 { font-size: 19px; margin: 0 0 12px; padding-bottom: 10px; border-bottom: 2px solid var(--accent); display: inline-block; }
+.skills ul { list-style: none; padding: 0; margin: 0; color: var(--muted); }
+.skills li { padding: 5px 0; }
+
+/* contact */
+.contact { text-align: center; }
+.contact .section-intro { margin-left: auto; margin-right: auto; }
+.contact .btns { justify-content: center; }
+footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+/* essay */
+.essay { padding: 72px 0 96px; }
+.essay h1 { font-size: clamp(36px, 5.5vw, 52px); }
+.essay .meta { color: var(--muted); margin: 0 0 48px; }
+.essay h2 { font-size: 28px; margin: 56px 0 14px; }
+.essay p { font-size: 19px; line-height: 1.75; margin: 0 0 22px; }
+.essay blockquote { margin: 36px 0; padding: 4px 0 4px 24px; border-left: 3px solid var(--accent); font-family: var(--serif); font-size: 24px; line-height: 1.45; font-style: italic; }
+.essay .back { display: inline-block; margin-top: 40px; font-weight: 600; }
