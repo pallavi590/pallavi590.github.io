@@ -32,12 +32,12 @@ a { color: inherit; }
 
 /* hero */
 .hero { position: relative; height: 100vh; height: clamp(640px, 100svh, 1000px); }
-.hero-main { position: absolute; left: 5%; right: 5%; bottom: 12%; max-width: 900px; }
+.hero-main { position: absolute; left: 5%; right: 40%; bottom: 12%; }
 h1 { font-size: clamp(40px, 6.6vw, 88px); font-weight: 700; letter-spacing: -.045em; line-height: 1.08; margin: 0; }
 .hl { background: var(--hl); padding: 0 .14em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .hero-sub { font-size: clamp(19px, 2vw, 26px); font-weight: 600; letter-spacing: -.02em; line-height: 1.42; margin: 28px 0 0; max-width: 640px; }
 .portrait {
-  position: absolute; right: 9%; top: 13%; width: clamp(150px, 17vw, 230px); aspect-ratio: 1; object-fit: cover; object-position: 50% 50%;
+  position: absolute; right: 7.5%; bottom: 12%; width: 28vw; max-width: 440px; aspect-ratio: 24 / 25; object-fit: cover; object-position: 50% 45%;
   border: 8px solid #f1f5f6;
 }
 
@@ -51,8 +51,10 @@ h2 { font-size: clamp(30px, 4.6vw, 58px); max-width: 960px; margin-bottom: 44px;
 .intro { margin: -24px 0 28px; font-weight: 500; }
 
 .beliefs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-.belief h3 { font-size: 22px; margin: 22px 0 12px; line-height: 1.1; }
-.belief p { margin: 0; font-size: 16px; }
+.beliefs { gap: 48px 64px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); max-width: 1180px; }
+.belief h3 { font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; text-transform: none; letter-spacing: -.035em; line-height: 1.12; margin: 18px 0 14px; }
+.belief p { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -.015em; line-height: 1.5; }
+h2.hero-style { font-size: clamp(34px, 5vw, 64px); font-weight: 700; text-transform: none; letter-spacing: -.045em; line-height: 1.1; }
 
 /* by the numbers marquee */
 .numbers { padding-left: 0; padding-right: 0; }
@@ -121,7 +123,7 @@ footer { padding: 0 5% 48px; }
   .numbers { padding-left: 0; padding-right: 0; }
   .numbers .tag.label { margin-left: 16px; }
   .hero .t-name { top: 28px !important; left: 16px !important; }
-  .portrait { left: 16px; right: auto; top: 76px; width: 150px; }
+  .portrait { left: 16px; right: auto; top: 76px; bottom: auto; width: 150px; aspect-ratio: 1; }
   .hero-main { left: 16px; right: 16px; bottom: 10%; }
   .panel { padding: 24px 20px; }
   .case summary { padding: 22px 20px; }
