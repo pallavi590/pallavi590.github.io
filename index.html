@@ -7,162 +7,144 @@
 <meta name="description" content="Pallavi N B is a marketer and long-form writer who finds the stories inside an organisation and makes technical things easy to understand.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<canvas id="mosaic" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
 
-<nav>
-  <div class="wrap">
-    <a class="name" href="#">Pallavi N B</a>
-    <ul>
-      <li><a href="#approach">Approach</a></li>
-      <li class="hide-sm"><a href="#highlights">Highlights</a></li>
-      <li><a href="#work">Work</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</nav>
-
+<!-- HERO -->
 <header class="hero">
-  <div class="wrap">
-    <div>
-      <p class="eyebrow">Marketing · Content · Strategy</p>
-      <h1>I find the stories an organisation <em>already has</em> and tell them well.</h1>
-      <p class="lede">I'm a marketer who loves long-form writing and making technical things easy to understand. I've worked across EV charging, renewable energy, deeptech venture capital, skincare and fashion. In every one of them, the best content came from working closely with the rest of the organisation.</p>
-      <div class="btns">
-        <a class="btn primary" href="#work">See my work</a>
-        <a class="btn" href="how-i-think-about-content.html">How I think about content</a>
-      </div>
-    </div>
-    <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Pallavi N B">
+  <span class="tag t-name" style="top:7%;left:5%">Pallavi N B</span>
+  <span class="tag t-role" style="top:7%;right:5%">Marketing &amp; Content</span>
+  <span class="tag stack sm-hide" style="top:19%;left:5%">Finding stories</span>
+  <span class="tag stack sm-hide" style="top:28%;left:22%">Long form, part 2</span>
+  <span class="tag v sm-hide" style="top:14%;left:46%">Strategy</span>
+  <span class="tag sm-hide" style="top:44%;right:5%">EV · Energy · Deeptech</span>
+  <span class="tag sm-hide" style="top:53%;right:14%">All across the org</span>
+
+  <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Pallavi N B">
+
+  <div class="hero-main">
+    <h1>I find the stories an organisation already has, and tell them well.</h1>
+    <p class="hero-sub">Marketer, long-form writer, and translator of technical things into plain language.</p>
   </div>
+
+  <span class="tag" style="bottom:5%;left:5%">Scroll ↓</span>
+  <span class="tag v sm-hide" style="bottom:6%;right:5%">What's the story?</span>
+  <span class="tag v sm-hide" style="bottom:6%;right:26%">Making hard things clear</span>
 </header>
 
+<main>
+
+<!-- 01 APPROACH -->
 <section id="approach">
-  <div class="wrap">
-    <p class="eyebrow">How I think about content</p>
-    <h2>Content belongs to the whole organisation, not just marketing.</h2>
-    <p class="section-intro">Good content works toward what the organisation is trying to achieve. It isn't a separate activity that marketing produces off on its own. These four ideas shape how I work.</p>
-    <div class="beliefs">
-      <div class="belief">
-        <div class="num">01</div>
-        <h3>It adds to the org's goals</h3>
-        <p>Every piece should help the business move: winning trust, opening a market, hiring, fundraising or changing behaviour. If it doesn't, it's noise.</p>
-      </div>
-      <div class="belief">
-        <div class="num">02</div>
-        <h3>Finding stories is a team effort</h3>
-        <p>The best stories sit with engineers, sales teams, founders and customers. My job is to go and find them, then shape them into something worth reading.</p>
-      </div>
-      <div class="belief">
-        <div class="num">03</div>
-        <h3>Strategy and content go together</h3>
-        <p>I plan the channels, SEO, PR and distribution alongside the writing. Planning without content gets you nowhere, and content without a plan is a guess.</p>
-      </div>
-      <div class="belief">
-        <div class="num">04</div>
-        <h3>Technical, made clear</h3>
-        <p>I love long-form, and I love taking something complex like grid-scale energy, EV charging or deeptech and explaining it so anyone can follow, without dumbing it down.</p>
-      </div>
-    </div>
-    <p class="read-more"><a href="how-i-think-about-content.html">Read the longer version →</a></p>
+  <span class="tag label">01 — How I think about content</span>
+  <span class="tag v side sm-hide">Within the org</span>
+  <h2>Content belongs to the whole organisation, not just marketing.</h2>
+  <div class="beliefs">
+    <div class="panel belief"><span class="tag inline">01</span><h3>It adds to the org's goals</h3><p>Every piece should help the business move: winning trust, opening a market, hiring, fundraising or changing behaviour. If it doesn't, it's noise.</p></div>
+    <div class="panel belief"><span class="tag inline">02</span><h3>Finding stories is a team effort</h3><p>The best stories sit with engineers, sales teams, founders and customers. My job is to go and find them, then shape them into something worth reading.</p></div>
+    <div class="panel belief"><span class="tag inline">03</span><h3>Strategy and content go together</h3><p>I plan the channels, SEO, PR and distribution alongside the writing. Planning without content gets you nowhere, and content without a plan is a guess.</p></div>
+    <div class="panel belief"><span class="tag inline">04</span><h3>Technical, made clear</h3><p>I love long-form, and I love taking something complex like energy, EV charging or deeptech and explaining it so anyone can follow, without dumbing it down.</p></div>
   </div>
 </section>
 
+<!-- 02 ESSAY -->
+<section id="essay">
+  <span class="tag label">02 — The longer version</span>
+  <span class="tag v side right sm-hide">Secret diary</span>
+  <article class="panel essay">
+    <h2>How I think about content</h2>
+    <p>A lot of organisations treat content as something the marketing team makes: a blog post here, a LinkedIn post there, a newsletter when someone remembers. It gets produced on its own, measured on its own, and quietly ignored by everyone else.</p>
+    <p>I think that's the wrong way round. Content is one of the ways an organisation explains itself to the world. It should push the same goals the rest of the company is pushing.</p>
+
+    <h3><span class="sq"></span>Content should add to the organisation</h3>
+    <p>Before I write anything, I ask what the organisation is trying to achieve right now. Maybe it's a fundraise, or entering a new city, or hiring engineers. Maybe customers need to trust a product they don't fully understand yet, or behaviour on the street needs to change.</p>
+    <p>At Kazam, one of those goals was getting auto-rickshaw drivers in Lucknow to change how they charged their vehicles. A clever social post wouldn't do that. It took an offline campaign that met drivers where they were. The content was the campaign, and it only worked because it was tied to a real business outcome.</p>
+    <blockquote>If a piece of content doesn't move something the organisation cares about, it isn't strategy. It's decoration.</blockquote>
+
+    <h3><span class="sq"></span>Finding stories is a team effort</h3>
+    <p>The most interesting stories in a company rarely start in marketing. They're in an engineer's explanation of why something failed in the field, or a salesperson's notes from a tough customer call, or a founder's offhand comment about why they started.</p>
+    <p>So a big part of my job is listening. I sit in on conversations, ask the "wait, why does that work?" questions, and chase down the people who know the details. Then I turn what I hear into something a reader will want to finish.</p>
+    <p>The organisation supplies the raw material, and I give it shape, structure and a place to land.</p>
+
+    <h3><span class="sq"></span>Strategy and content go together</h3>
+    <p>I don't like separating "the strategy people" from "the content people." A plan for SEO, PR, social and email is only as good as what goes into it, and good writing goes nowhere without a plan for how it'll be found.</p>
+    <p>When I plan, I think about where each piece will live, who it's for, what it should lead to next, and how we'll know if it worked. When I write, I keep that plan in mind. Doing both is what lets content build up over time instead of disappearing after a day.</p>
+
+    <h3><span class="sq"></span>Long-form, and making hard things clear</h3>
+    <p>I'm happiest writing something long and careful, like a whitepaper on residential EV charging, an explainer on financing India's energy transition, or a founder story that takes time to unfold.</p>
+    <p>Most of what I write about is technical: grids, batteries, peer-to-peer energy trading, deeptech. My test is simple. Could someone smart but outside the field read it and come away understanding it, without feeling talked down to? That means picking the right example, cutting the jargon that isn't needed, keeping the jargon that is, and explaining it once and clearly.</p>
+    <p>Making something easy to understand is not the same as making it shallow. The work is in keeping the depth while removing the friction.</p>
+  </article>
+</section>
+
+<!-- 03 HIGHLIGHTS -->
 <section id="highlights">
-  <div class="wrap">
-    <p class="eyebrow">Highlights</p>
-    <h2>Some things I've made happen</h2>
-    <p class="section-intro">Campaigns, launches, reports and revenue, across B2B, B2C and climate tech.</p>
-    <div class="highlights">
-      <ul>
-        <li><strong>Changed EV charging habits on the ground</strong><span>Ran an offline campaign in Lucknow to change how auto-rickshaw drivers charge their vehicles.</span></li>
-        <li><strong>Launched India's first peer-to-peer energy trading platform</strong><span>Led the launch communications for Kazam Buzz, which lets people trade renewable energy with each other.</span></li>
-        <li><strong>Published research with IEEE</strong><span>Published a report on residential EV charging in India, written as a systems perspective.</span></li>
-        <li><strong>Built brands</strong><span>Built the branding for Kazam and Unicorn India Ventures, and designed Kazam's stall at the Bharat Mobility Expo.</span></li>
-        <li><strong>Drove revenue directly</strong><span>Earned ₹2 lakh in one month through influencer marketing at Cosmix, and ₹50k in B2B sales by placing Little Earth's products in eco-conscious hotels.</span></li>
-        <li><strong>Three years of writing across very different fields</strong><span>Equine health, energy, founder stories, SaaS tools, skincare, fashion, tiles and more.</span></li>
-      </ul>
-      <div class="photo-stack">
-        <figure><img src="assets/nasscom.jpg" alt="Pallavi at the NASSCOM Future Forge awards" loading="lazy"><figcaption>At NASSCOM Future Forge</figcaption></figure>
-        <figure><img src="assets/charging.jpg" alt="Kazam EV charging station with electric scooters" loading="lazy"><figcaption>EV charging on the ground with Kazam</figcaption></figure>
-      </div>
+  <span class="tag label">03 — Things I've made happen</span>
+  <span class="tag v side sm-hide">Let's go</span>
+  <div class="hl-grid">
+    <ul class="panel list">
+      <li><span class="sq"></span><div><strong>Changed EV charging habits on the ground</strong>Ran an offline campaign in Lucknow to change how auto-rickshaw drivers charge their vehicles.</div></li>
+      <li><span class="sq"></span><div><strong>Launched India's first peer-to-peer energy trading platform</strong>Led launch communications for Kazam Buzz, which lets people trade renewable energy with each other.</div></li>
+      <li><span class="sq"></span><div><strong>Published research with IEEE</strong>A report on residential EV charging in India, written as a systems perspective.</div></li>
+      <li><span class="sq"></span><div><strong>Built brands</strong>Branding for Kazam and Unicorn India Ventures, and Kazam's stall at the Bharat Mobility Expo.</div></li>
+      <li><span class="sq"></span><div><strong>Drove revenue directly</strong>₹2 lakh in one month through influencer marketing at Cosmix; ₹50k in B2B sales placing Little Earth products in eco-conscious hotels.</div></li>
+      <li><span class="sq"></span><div><strong>Three years of writing across very different fields</strong>Equine health, energy, founder stories, SaaS tools, skincare, fashion, tiles and more.</div></li>
+    </ul>
+    <div class="photos">
+      <figure><img src="assets/nasscom.jpg" alt="Pallavi at the NASSCOM Future Forge awards" loading="lazy"><figcaption class="tag inline">NASSCOM Future Forge</figcaption></figure>
+      <figure><img src="assets/charging.jpg" alt="Kazam EV charging station with electric scooters" loading="lazy"><figcaption class="tag inline">EV charging, on the ground</figcaption></figure>
     </div>
-    <h3 style="margin-top:56px;font-size:20px">Brands I've worked with</h3>
-    <div class="brands">
-      <span>Unicorn India Ventures</span><span>Kazam</span><span>Cosmix</span><span>Bhima</span><span>DH</span><span>Little Earth</span>
-    </div>
+  </div>
+  <div class="brands">
+    <span class="tag inline">Brands I've worked with</span>
+    <span class="chip">Unicorn India Ventures</span><span class="chip">Kazam</span><span class="chip">Cosmix</span><span class="chip">Bhima</span><span class="chip">DH</span><span class="chip">Little Earth</span>
   </div>
 </section>
 
+<!-- 04 WORK -->
 <section id="work">
-  <div class="wrap">
-    <p class="eyebrow">Selected work</p>
-    <h2>Writing, research and launches</h2>
-    <p class="section-intro">A few pieces I'm proud of. Most of them take a technical subject and make it clear.</p>
-    <div class="work">
-      <a class="card" href="https://aeee.in/our-publications/residential-ev-charging-in-india-a-systems-perspective/" target="_blank" rel="noopener">
-        <div class="tag">Whitepaper</div>
-        <h3>Residential EV Charging in India: A Systems Perspective</h3>
-        <p>A published report on how home EV charging fits into India's homes, grid and policy.</p>
-      </a>
-      <a class="card" href="https://blog.kazam.energy/download/the-blueprint-to-building-a-strong-ev-network/" target="_blank" rel="noopener">
-        <div class="tag">Whitepaper</div>
-        <h3>The Blueprint to Building a Strong EV Network</h3>
-        <p>A practical guide to planning and scaling EV charging infrastructure.</p>
-      </a>
-      <a class="card" href="https://play.google.com/store/apps/details?id=energy.kazam.buzz&hl=en_IN" target="_blank" rel="noopener">
-        <div class="tag">Product launch</div>
-        <h3>Kazam Buzz</h3>
-        <p>Launch communications for India's first peer-to-peer renewable energy trading platform.</p>
-      </a>
-      <a class="card" href="https://economictimes.indiatimes.com/tech/funding/ev-energy-tech-startup-kazam-raises-6-2-million-from-ifc-vertex-ventures-avaana-capital-advisors/articleshow/122028248.cms" target="_blank" rel="noopener">
-        <div class="tag">PR</div>
-        <h3>Kazam's $6.2M raise in The Economic Times</h3>
-        <p>Funding coverage for Kazam's round with IFC, Vertex Ventures and Avaana Capital.</p>
-      </a>
-      <a class="card" href="https://youtu.be/6UGpNWJFUuQ" target="_blank" rel="noopener">
-        <div class="tag">Video</div>
-        <h3>Video storytelling</h3>
-        <p>Scripted short and long-form video that explains EV charging to drivers, hosts and partners.</p>
-      </a>
-      <a class="card" href="https://www.unicornivc.com/" target="_blank" rel="noopener">
-        <div class="tag">Brand</div>
-        <h3>Unicorn India Ventures</h3>
-        <p>Brand, newsletter and content for a deeptech venture capital fund and its portfolio companies.</p>
-      </a>
-    </div>
+  <span class="tag label">04 — Selected work</span>
+  <span class="tag v side right sm-hide">Walking # 5</span>
+  <div class="panel work">
+    <a href="https://aeee.in/our-publications/residential-ev-charging-in-india-a-systems-perspective/" target="_blank" rel="noopener"><span class="k">Whitepaper</span><span class="t">Residential EV Charging in India: A Systems Perspective</span><span class="d">How home EV charging fits into India's homes, grid and policy.</span><span class="a">↗</span></a>
+    <a href="https://blog.kazam.energy/download/the-blueprint-to-building-a-strong-ev-network/" target="_blank" rel="noopener"><span class="k">Whitepaper</span><span class="t">The Blueprint to Building a Strong EV Network</span><span class="d">A practical guide to planning and scaling EV charging infrastructure.</span><span class="a">↗</span></a>
+    <a href="https://play.google.com/store/apps/details?id=energy.kazam.buzz&amp;hl=en_IN" target="_blank" rel="noopener"><span class="k">Launch</span><span class="t">Kazam Buzz</span><span class="d">Launch communications for India's first peer-to-peer renewable energy trading platform.</span><span class="a">↗</span></a>
+    <a href="https://economictimes.indiatimes.com/tech/funding/ev-energy-tech-startup-kazam-raises-6-2-million-from-ifc-vertex-ventures-avaana-capital-advisors/articleshow/122028248.cms" target="_blank" rel="noopener"><span class="k">PR</span><span class="t">Kazam's $6.2M raise in The Economic Times</span><span class="d">Funding coverage for the round with IFC, Vertex Ventures and Avaana Capital.</span><span class="a">↗</span></a>
+    <a href="https://youtu.be/6UGpNWJFUuQ" target="_blank" rel="noopener"><span class="k">Video</span><span class="t">Video storytelling</span><span class="d">Short and long-form video scripts that explain EV charging to drivers, hosts and partners.</span><span class="a">↗</span></a>
+    <a href="https://www.unicornivc.com/" target="_blank" rel="noopener"><span class="k">Brand</span><span class="t">Unicorn India Ventures</span><span class="d">Brand, newsletter and content for a deeptech venture capital fund and its portfolio.</span><span class="a">↗</span></a>
   </div>
 </section>
 
+<!-- 05 SKILLS -->
 <section id="skills">
-  <div class="wrap">
-    <p class="eyebrow">Skills</p>
-    <h2>What I've picked up over the years</h2>
-    <p class="section-intro">From the plan all the way through to the published piece.</p>
-    <div class="skills">
-      <div><h3>Strategy & planning</h3><ul><li>SEO strategy</li><li>PR strategy</li><li>360° campaigns</li><li>Analytics</li></ul></div>
-      <div><h3>Content</h3><ul><li>Long-form articles</li><li>Whitepapers & reports</li><li>Email marketing</li><li>Short & long-form video scripts</li></ul></div>
-      <div><h3>Growth & distribution</h3><ul><li>Social media management</li><li>Influencer marketing</li><li>Paid ads</li><li>BTL campaigns</li></ul></div>
-      <div><h3>Marketing ops</h3><ul><li>Website migration</li><li>Events</li><li>Team management</li><li>Mailchimp, Google Workspace, Clarity, Hootsuite, Zoho, Meta Ads</li></ul></div>
-    </div>
+  <span class="tag label">05 — Skills racked up over the years</span>
+  <div class="skills">
+    <div class="panel"><h3>Strategy &amp; planning</h3><ul><li>SEO strategy</li><li>PR strategy</li><li>360° campaigns</li><li>Analytics</li></ul></div>
+    <div class="panel"><h3>Content</h3><ul><li>Long-form articles</li><li>Whitepapers &amp; reports</li><li>Email marketing</li><li>Video scripting</li></ul></div>
+    <div class="panel"><h3>Growth &amp; distribution</h3><ul><li>Social media</li><li>Influencer marketing</li><li>Paid ads</li><li>BTL campaigns</li></ul></div>
+    <div class="panel"><h3>Marketing ops</h3><ul><li>Website migration</li><li>Events</li><li>Team management</li><li>Mailchimp, Google Workspace, Clarity, Hootsuite, Zoho, Meta Ads</li></ul></div>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <p class="eyebrow">Say hello</p>
-    <h2>Have a story that needs telling?</h2>
-    <p class="section-intro">I'm always happy to talk about content, strategy, or how to make a hard topic easy to explain.</p>
-    <div class="btns">
-      <a class="btn primary" href="https://www.linkedin.com/in/pallavinb/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://drive.google.com/file/d/1rvUwwzQTj2HUpVPxg-PyXjt_TgXPXCTh/view?usp=sharing" target="_blank" rel="noopener">Download résumé</a>
-      <a class="btn" href="https://www.instagram.com/pallawhee/" target="_blank" rel="noopener">Instagram</a>
-    </div>
+<!-- 06 CONTACT -->
+<section id="contact">
+  <span class="tag label">06 — Say hello</span>
+  <span class="tag v side right sm-hide">What's home?</span>
+  <h2 class="big">Have a story that needs telling?</h2>
+  <div class="links">
+    <a class="tag inline lnk" href="https://www.linkedin.com/in/pallavinb/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="tag inline lnk" href="https://drive.google.com/file/d/1rvUwwzQTj2HUpVPxg-PyXjt_TgXPXCTh/view?usp=sharing" target="_blank" rel="noopener">Résumé ↗</a>
+    <a class="tag inline lnk" href="https://www.instagram.com/pallawhee/" target="_blank" rel="noopener">Instagram ↗</a>
   </div>
 </section>
 
-<footer>© 2026 Pallavi N B</footer>
+</main>
+<footer><span class="tag inline">© 2026 Pallavi N B</span></footer>
+
+<script src="mosaic.js"></script>
 </body>
 </html>
